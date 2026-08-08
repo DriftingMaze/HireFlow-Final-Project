@@ -1,0 +1,13 @@
+spring.application.name=hireflow-audit-log-service
+server.port=5002
+
+spring.rabbitmq.host=localhost
+spring.rabbitmq.port=5672
+spring.rabbitmq.username=guest
+spring.rabbitmq.password=guest
+
+spring.data.mongodb.uri=mongodb://localhost:27017/hireflow_audit
+
+logging.level.com.hireflow.audit=INFO
+logging.pattern.console=%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n
+logging.file.name=logs/hireflow-audit-log-service.log
